@@ -1,6 +1,6 @@
 # 第九章　跨語言粗口類型學比較：粵語粗口的語法深度為何如此獨特？
 
-[← 第八章：完整詞彙總表與構詞演化圖譜](08_complete_list_and_evolution_graph.md)｜[總目錄](../README.md)｜[下一章：參考文獻 →](99_references.md)
+[← 第八章：完整詞彙總表與構詞演化圖譜](08_complete_list_and_evolution_graph.md)｜[總目錄](README.md)｜[下一章：參考文獻 →](99_references.md)
 
 ---
 
