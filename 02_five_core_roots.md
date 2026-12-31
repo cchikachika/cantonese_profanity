@@ -1,6 +1,6 @@
 # 第二章　五大字根詞條
 
-[← 第一章：概論與字形](01_overview_and_orthography.md)｜[總目錄](../README.md)｜[下一章：中綴構詞法 →](03_infixation.md)
+[← 第一章：概論與字形](01_overview_and_orthography.md)｜[總目錄](README.md)｜[下一章：中綴構詞法 →](03_infixation.md)
 
 ---
 
