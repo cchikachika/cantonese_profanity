@@ -1,6 +1,6 @@
 # 第三章　中綴構詞法
 
-[← 第二章：五大字根詞條](02_five_core_roots.md)｜[總目錄](../README.md)｜[下一章：句式與構式 →](04_constructions.md)
+[← 第二章：五大字根詞條](02_five_core_roots.md)｜[總目錄](README.md)｜[下一章：句式與構式 →](04_constructions.md)
 
 ---
 
