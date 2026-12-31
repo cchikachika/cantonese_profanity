@@ -1,6 +1,6 @@
 # 第五章　五大字以外的粗口
 
-[← 第四章：句式與構式](04_constructions.md)｜[總目錄](../README.md)｜[下一章：委婉、避諱與網絡變體 →](06_euphemism_and_internet_variants.md)
+[← 第四章：句式與構式](04_constructions.md)｜[總目錄](README.md)｜[下一章：委婉、避諱與網絡變體 →](06_euphemism_and_internet_variants.md)
 
 ---
 
