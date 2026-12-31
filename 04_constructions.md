@@ -1,6 +1,6 @@
 # 第四章　句式與構式
 
-[← 第三章：中綴構詞法](03_infixation.md)｜[總目錄](../README.md)｜[下一章：五大字以外的粗口 →](05_other_curses.md)
+[← 第三章：中綴構詞法](03_infixation.md)｜[總目錄](README.md)｜[下一章：五大字以外的粗口 →](05_other_curses.md)
 
 ---
 
