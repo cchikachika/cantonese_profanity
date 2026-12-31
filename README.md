@@ -132,17 +132,16 @@ The written text follows Hong Kong Standard Written Chinese; examples are in col
 
 ```text
 README.md                                    總目錄、摘要、研究方法
-chapters/
-  01_overview_and_orthography.md             第一章　概論與字形
-  02_five_core_roots.md                      第二章　五大字根詞條
-  03_infixation.md                           第三章　中綴構詞法
-  04_constructions.md                        第四章　句式與構式
-  05_other_curses.md                         第五章　五大字以外的粗口
-  06_euphemism_and_internet_variants.md      第六章　委婉、避諱與網絡變體
-  07_pragmatics.md                           第七章　語用學
-  08_complete_list_and_evolution_graph.md    第八章　完整詞彙總表與構詞演化圖譜
-  09_cross_linguistic_comparison.md          第九章　跨語言粗口類型學比較
-  99_references.md                           參考文獻
+01_overview_and_orthography.md             第一章　概論與字形
+02_five_core_roots.md                      第二章　五大字根詞條
+03_infixation.md                           第三章　中綴構詞法
+04_constructions.md                        第四章　句式與構式
+05_other_curses.md                         第五章　五大字以外的粗口
+06_euphemism_and_internet_variants.md      第六章　委婉、避諱與網絡變體
+07_pragmatics.md                           第七章　語用學
+08_complete_list_and_evolution_graph.md    第八章　完整詞彙總表與構詞演化圖譜
+09_cross_linguistic_comparison.md          第九章　跨語言粗口類型學比較
+99_references.md                           參考文獻
 ```
 
 本文使用 GitHub Markdown 的提示框（`> [!NOTE]`）、Mermaid 流程圖及數學公式，請直接在 GitHub 上閱讀。
