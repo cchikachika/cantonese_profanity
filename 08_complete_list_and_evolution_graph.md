@@ -1,6 +1,6 @@
 # 第八章　完整詞彙總表與構詞演化圖譜
 
-[← 第七章：語用學](07_pragmatics.md)｜[總目錄](../README.md)｜[下一章：跨語言粗口類型學比較 →](09_cross_linguistic_comparison.md)
+[← 第七章：語用學](07_pragmatics.md)｜[總目錄](README.md)｜[下一章：跨語言粗口類型學比較 →](09_cross_linguistic_comparison.md)
 
 ---
 
