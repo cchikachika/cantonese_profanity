@@ -43,16 +43,16 @@ The written text follows Hong Kong Standard Written Chinese; examples are in col
 
 | 章 | 標題 | 內容提要 |
 | :---: | :--- | :--- |
-| 一 | [概論與字形](chapters/01_overview_and_orthography.md) | 定義、「五大粗口」、同音借字與「門」部專用字、同形字問題、懶音、社會規管 |
-| 二 | [五大字根詞條](chapters/02_five_core_roots.md) | 屌、閪、撚、鳩、柒逐字詳述：讀音、本義、詞性、派生詞、語義淡化 |
-| 三 | [中綴構詞法](chapters/03_infixation.md) | 插入、替換、附加與剝離測試；音系規律與第一音節樞紐；功能詞優先與動補橋樑；極性反轉與「驚閪／怕鳩」異化；名詞語用標記；多重中綴；Tam（2020）檢討 |
-| 四 | [句式與構式](chapters/04_constructions.md) | 問候語構式、`x你個Y`、反諷否定、挑釁反問、疑問詞、時段頻率、鬧人名詞、句末助詞 |
-| 五 | [五大字以外的粗口](chapters/05_other_curses.md) | 仆街、冚家鏟、躝屍、八婆、契弟、黐線、戇居等詞源與語法 |
-| 六 | [委婉、避諱與網絡變體](chapters/06_euphemism_and_internet_variants.md) | 近音替代、字形替代、拉丁字母、數字、縮寫暗號、改字反語、語碼轉換 |
-| 七 | [語用學](chapters/07_pragmatics.md) | 情緒宣洩、強調、群體認同、幽默、正面讚嘆、場合禁忌 |
-| 八 | [完整詞彙總表與構詞演化圖譜](chapters/08_complete_list_and_evolution_graph.md) | 六大演化流程圖（如 `唔知 → 唔撚知 → 唔撚柒鳩知`）及十二大類詞彙總表 |
-| 九 | [跨語言粗口類型學比較](chapters/09_cross_linguistic_comparison.md) | 與英語、日語、普通話、閩南／潮州話、俄語 *Mat*、魁北克法語 *Sacres* 及西班牙語對照；七種語言十個層面對照表 |
-| — | [參考文獻](chapters/99_references.md) | 學術文獻、網頁及工具書，並標明實際取用程度 |
+| 一 | [概論與字形](01_overview_and_orthography.md) | 定義、「五大粗口」、同音借字與「門」部專用字、同形字問題、懶音、社會規管 |
+| 二 | [五大字根詞條](02_five_core_roots.md) | 屌、閪、撚、鳩、柒逐字詳述：讀音、本義、詞性、派生詞、語義淡化 |
+| 三 | [中綴構詞法](03_infixation.md) | 插入、替換、附加與剝離測試；音系規律與第一音節樞紐；功能詞優先與動補橋樑；極性反轉與「驚閪／怕鳩」異化；名詞語用標記；多重中綴；Tam（2020）檢討 |
+| 四 | [句式與構式](04_constructions.md) | 問候語構式、`x你個Y`、反諷否定、挑釁反問、疑問詞、時段頻率、鬧人名詞、句末助詞 |
+| 五 | [五大字以外的粗口](05_other_curses.md) | 仆街、冚家鏟、躝屍、八婆、契弟、黐線、戇居等詞源與語法 |
+| 六 | [委婉、避諱與網絡變體](06_euphemism_and_internet_variants.md) | 近音替代、字形替代、拉丁字母、數字、縮寫暗號、改字反語、語碼轉換 |
+| 七 | [語用學](07_pragmatics.md) | 情緒宣洩、強調、群體認同、幽默、正面讚嘆、場合禁忌 |
+| 八 | [完整詞彙總表與構詞演化圖譜](08_complete_list_and_evolution_graph.md) | 六大演化流程圖（如 `唔知 → 唔撚知 → 唔撚柒鳩知`）及十二大類詞彙總表 |
+| 九 | [跨語言粗口類型學比較](09_cross_linguistic_comparison.md) | 與英語、日語、普通話、閩南／潮州話、俄語 *Mat*、魁北克法語 *Sacres* 及西班牙語對照；七種語言十個層面對照表 |
+| — | [參考文獻](99_references.md) | 學術文獻、網頁及工具書，並標明實際取用程度 |
 
 ---
 
