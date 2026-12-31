@@ -1,6 +1,6 @@
 # 第一章　概論與字形
 
-[← 總目錄](../README.md)｜[下一章：五大字根詞條 →](02_five_core_roots.md)
+[← 總目錄](README.md)｜[下一章：五大字根詞條 →](02_five_core_roots.md)
 
 ---
 
