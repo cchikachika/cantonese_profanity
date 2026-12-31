@@ -1,6 +1,6 @@
 # 第七章　語用學
 
-[← 第六章：委婉、避諱與網絡變體](06_euphemism_and_internet_variants.md)｜[總目錄](../README.md)｜[下一章：完整詞彙總表與構詞演化圖譜 →](08_complete_list_and_evolution_graph.md)
+[← 第六章：委婉、避諱與網絡變體](06_euphemism_and_internet_variants.md)｜[總目錄](README.md)｜[下一章：完整詞彙總表與構詞演化圖譜 →](08_complete_list_and_evolution_graph.md)
 
 ---
 
