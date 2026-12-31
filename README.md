@@ -155,7 +155,7 @@ chapters/
   title  = {粵語粗口：語法、構詞與語用 (Cantonese Profanity: Grammar, Word Formation and Pragmatics)},
   year   = {2027},
   note   = {Version 1.0},
-  url    = {〔待填：GitHub 網址〕}
+  url    = {https://github.com/cchikachika/cantonese_profanity/}
 }
 ```
 
