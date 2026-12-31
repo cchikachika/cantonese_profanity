@@ -5,7 +5,7 @@
 > [!CAUTION]
 > 本文屬**描述性語言學研究**，旨在記錄及保存粵語粗口（profanity／cursing language）的語法特點。內文大量直接引用粗俗及冒犯性詞語，以及網上討論區的原文例句，並不代表作者認同或鼓勵在任何場合使用。
 
-**作者**：〔待填〕　｜　**版本**：1.0　｜　**語言**：香港書面語（例句為粵語口語）
+**作者**：Chika, Claude Opus 5.5 High, Gemini Carbon High　｜　**版本**：1.0　｜　**語言**：香港書面語（例句為粵語口語）
 
 ---
 
@@ -151,7 +151,7 @@ chapters/
 
 ```bibtex
 @misc{cantonese_profanity,
-  author = {〔待填〕},
+  author = {Chika, Claude Opus 5.5 High, Gemini Carbon High},
   title  = {粵語粗口：語法、構詞與語用 (Cantonese Profanity: Grammar, Word Formation and Pragmatics)},
   year   = {2027},
   note   = {Version 1.0},
