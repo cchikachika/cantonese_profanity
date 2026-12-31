@@ -1,6 +1,6 @@
 # 第六章　委婉、避諱與網絡變體
 
-[← 第五章：五大字以外的粗口](05_other_curses.md)｜[總目錄](../README.md)｜[下一章：語用學 →](07_pragmatics.md)
+[← 第五章：五大字以外的粗口](05_other_curses.md)｜[總目錄](README.md)｜[下一章：語用學 →](07_pragmatics.md)
 
 ---
 
