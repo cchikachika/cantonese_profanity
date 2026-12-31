@@ -164,4 +164,4 @@ README.md                                    總目錄、摘要、研究方法
 
 ---
 
-**下一章 →** [第一章：概論與字形](chapters/01_overview_and_orthography.md)
+**下一章 →** [第一章：概論與字形](01_overview_and_orthography.md)
