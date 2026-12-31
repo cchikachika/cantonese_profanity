@@ -1,4 +1,4 @@
-# 粵語粗口：語法、構詞與語用
+# 香港粗口大典：語法、構詞與語用
 
 *Cantonese Profanity: Grammar, Word Formation and Pragmatics*
 
