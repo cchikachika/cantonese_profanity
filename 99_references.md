@@ -1,6 +1,6 @@
 # 參考文獻
 
-[← 第九章：跨語言粗口類型學比較](09_cross_linguistic_comparison.md)｜[總目錄](../README.md)
+[← 第九章：跨語言粗口類型學比較](09_cross_linguistic_comparison.md)｜[總目錄](README.md)
 
 ---
 
